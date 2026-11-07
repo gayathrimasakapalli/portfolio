@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masakapalli Gayathri | React.js & Frontend Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Masakapalli Gayathri, a Computer Science and Engineering graduate specializing in AI, React.js web development, Python full-stack development, and AI/ML projects." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#5853f3',
+              700: '#4f46e5'
+            },
+            neon: '#a855f7'
+          },
+          dropShadow: {
+            glow: '0 0 25px rgba(99,102,241,.45)'
+          },
+          boxShadow: {
+            glass: '0 8px 40px rgba(0,0,0,.15)'
+          },
+          backdropBlur: {
+            xs: '2px'
+          }
+        }
+      }
+    }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+
+    .animate-gradient {
+      background-size: 200% 200%;
+      animation: gradientShift 12s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .glass-border {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 selection:bg-brand-500 selection:text-white">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 z-50 w-full">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="mt-3 flex items-center justify-between rounded-2xl bg-white/60 px-4 py-3 shadow-lg backdrop-blur-md glass-border">
+
+        <a href="#home" class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-brand-500 via-neon to-fuchsia-500 text-white font-bold">G</span>
+          <span class="text-lg font-semibold tracking-wide">MASAKAPALLI GAYATHRI</span>
+        </a>
+
+        <button
+          id="menuBtn"
+          type="button"
+          class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl hover:bg-white/60"
+          aria-label="Open menu"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <nav id="nav" class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="#about" class="hover:text-brand-700">About</a>
+          <a href="#skills" class="hover:text-brand-700">Skills</a>
+          <a href="#projects" class="hover:text-brand-700">Client Work</a>
+          <a href="#academic-projects" class="hover:text-brand-700">Academic Projects</a>
+          <a href="#experience" class="hover:text-brand-700">Experience</a>
+          <a href="#contact" class="hover:text-brand-700">Contact</a>
+          <a href="#contact" class="rounded-xl bg-gradient-to-r from-brand-500 to-neon px-4 py-2 text-white shadow hover:drop-shadow-glow">Hire Me</a>
+        </nav>
+      </div>
+
+      <div id="mobileNav" class="md:hidden hidden mt-2 rounded-xl bg-white/70 px-4 py-3 shadow-lg backdrop-blur-md">
+        <div class="grid gap-3 text-sm font-medium">
+          <a href="#about" class="hover:text-brand-700">About</a>
+          <a href="#skills" class="hover:text-brand-700">Skills</a>
+          <a href="#projects" class="hover:text-brand-700">Client Work</a>
+          <a href="#academic-projects" class="hover:text-brand-700">Academic Projects</a>
+          <a href="#experience" class="hover:text-brand-700">Experience</a>
+          <a href="#contact" class="hover:text-brand-700">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative flex min-h-[92vh] items-center overflow-hidden pt-28">
+    <div class="absolute inset-0 -z-10 animate-gradient bg-gradient-to-br from-brand-500 via-purple-600 to-fuchsia-500 opacity-90"></div>
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,.35),transparent_60%)]"></div>
+
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-6 md:grid-cols-2">
+      <div class="text-white" data-aos="fade-right">
+        <p class="mb-2 inline-flex rounded-full bg-white/20 px-3 py-1 text-xs font-semibold tracking-wide glass-border">
+          Vibe coding • AI • Web Development
+        </p>
+
+        <h1 class="text-4xl font-extrabold leading-tight md:text-6xl drop-shadow">
+          Hi, I'm <span class="underline decoration-white/60">MASAKAPALLI GAYATHRI</span><br />
+          <span id="typewrite" class="bg-gradient-to-r from-white to-white/70 bg-clip-text text-transparent"></span>
+        </h1>
+
+        <p class="mt-5 max-w-xl text-white/90">
+          CSE (AI) Graduate crafting bold web experiences and AI-powered apps. I love turning ideas into interactive, performant products.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects" class="rounded-xl bg-white px-5 py-3 font-semibold text-gray-900 shadow hover:shadow-lg">See Projects</a>
+          <a href="#contact" class="rounded-xl bg-black/30 px-5 py-3 font-semibold text-white glass-border hover:bg-black/40">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="relative" data-aos="zoom-in">
+        <div class="mx-auto h-72 w-72 rounded-[2rem] bg-white/15 p-1 shadow-2xl backdrop-blur-md glass-border md:h-80 md:w-80">
+          <div class="h-full w-full rounded-[1.6rem] bg-[url('profile.png')] bg-cover bg-center"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="relative py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="grid items-center gap-12 md:grid-cols-2">
+
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-extrabold text-gray-900">About Me</h2>
+
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            I'm Masakapalli Gayathri, a Computer Science and Engineering graduate specializing in AI. I enjoy building clean, responsive, and user-friendly websites using React and modern web technologies. I love learning new skills, solving problems, and creating digital experiences that help businesses grow.
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-3">
+            <span class="rounded-xl bg-purple-50 px-3 py-1 text-purple-700 text-sm">Web Development</span>
+            <span class="rounded-xl bg-pink-50 px-3 py-1 text-pink-700 text-sm">Vibe Coding</span>
+            <span class="rounded-xl bg-indigo-50 px-3 py-1 text-indigo-700 text-sm">Prompt Engineering</span>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="g.resume.pdf" download class="rounded-xl bg-gradient-to-r from-brand-500 to-neon px-5 py-3 font-semibold text-white shadow hover:drop-shadow-glow">
+              Download Resume
+            </a>
+
+            <a href="https://github.com/gayathrimasakapalli" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-gray-300 px-5 py-3 font-semibold text-gray-700 hover:bg-gray-100">
+              GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/masakapalligayathri" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-gray-300 px-5 py-3 font-semibold text-gray-700 hover:bg-gray-100">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="grid gap-6" data-aos="fade-left">
+          <div class="rounded-2xl bg-white/70 p-6 shadow-xl backdrop-blur-md glass-border">
+            <h3 class="text-xl font-semibold">What I love</h3>
+            <p class="mt-2 text-gray-600">
+              I love creating beautiful and user-friendly websites, exploring new technologies, and bringing creative ideas to life. I enjoy solving problems, improving website designs, learning new skills, and building responsive websites that work smoothly across devices. I'm passionate about creating meaningful digital experiences that combine creativity, functionality, and simplicity.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white/70 p-6 shadow-xl backdrop-blur-md glass-border">
+            <h3 class="text-xl font-semibold">Current Focus</h3>
+            <p class="mt-2 text-gray-600">
+              I'm currently focused on building modern, responsive websites using React.js and improving my skills in UI design, animations, and website performance. I'm also working on real-world projects and strengthening my full-stack development skills.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="relative bg-gradient-to-b from-white to-gray-100 py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="text-center text-3xl font-extrabold">Skills</h2>
+      <p class="mt-2 text-center text-gray-600">A mix of web, AI, and development tools I use</p>
+
+      <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in">Python</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="50">HTML5</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="100">CSS3</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="150">JavaScript</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="200">React.js</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="250">Django</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="300">MySQL</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="350">APIs</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="400">NumPy</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="450">Scikit-learn</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="500">GitHub</div>
+        <div class="rounded-xl bg-white/80 p-4 text-center font-semibold shadow glass-border" data-aos="zoom-in" data-aos-delay="550">VS Code</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT PROJECTS -->
+  <section id="projects" class="relative py-20">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(99,102,241,0.10),transparent_60%)]"></div>
+
+    <div class="mx-auto max-w-7xl px-6">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brand-700">Selected Client Work</p>
+        <h2 class="mt-2 text-3xl font-extrabold">My Projects</h2>
+        <p class="mt-3 max-w-2xl text-gray-600">
+          Business websites designed and developed to present each brand clearly and help customers find the information they need.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Jaya Interiors -->
+        <article class="group overflow-hidden rounded-2xl bg-white/80 p-4 shadow-xl backdrop-blur-md transition hover:-translate-y-1 hover:shadow-2xl glass-border" data-aos="fade-up">
+          <a href="https://jayainteriors.com" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-44 overflow-hidden rounded-xl bg-gradient-to-br from-stone-200 via-amber-100 to-stone-400">
+              <img alt="Jaya Interiors website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1280&auto=format&fit=crop" />
+            </div>
+            <div class="p-2">
+              <h3 class="mt-4 text-xl font-semibold">Jaya Interiors</h3>
+              <p class="mt-2 text-gray-600">A polished interior design business website showcasing spaces, design services, and the brand's work in a clean visual layout.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-md bg-brand-50 px-2 py-1 text-brand-700">React</span>
+                <span class="rounded-md bg-purple-50 px-2 py-1 text-purple-700">Responsive UI</span>
+                <span class="rounded-md bg-pink-50 px-2 py-1 text-pink-700">Web Design</span>
+              </div>
+              <span class="mt-4 inline-block text-sm font-semibold text-brand-700">Visit Website ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- SVSS Nursery -->
+        <article class="group overflow-hidden rounded-2xl bg-white/80 p-4 shadow-xl backdrop-blur-md transition hover:-translate-y-1 hover:shadow-2xl glass-border" data-aos="fade-up" data-aos-delay="75">
+          <a href="https://svssnursery.com" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-44 overflow-hidden rounded-xl bg-gradient-to-br from-green-200 via-emerald-100 to-lime-300">
+              <img alt="SVSS Nursery website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=1280&auto=format&fit=crop" />
+            </div>
+            <div class="p-2">
+              <h3 class="mt-4 text-xl font-semibold">SVSS Nursery</h3>
+              <p class="mt-2 text-gray-600">A nursery website presenting plants, gardening and landscaping services, a gallery, and contact details in a nature-inspired design.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-md bg-brand-50 px-2 py-1 text-brand-700">React</span>
+                <span class="rounded-md bg-purple-50 px-2 py-1 text-purple-700">Plant Gallery</span>
+                <span class="rounded-md bg-pink-50 px-2 py-1 text-pink-700">Responsive UI</span>
+              </div>
+              <span class="mt-4 inline-block text-sm font-semibold text-brand-700">Visit Website ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Kotla Medical Stores -->
+        <article class="group overflow-hidden rounded-2xl bg-white/80 p-4 shadow-xl backdrop-blur-md transition hover:-translate-y-1 hover:shadow-2xl glass-border" data-aos="fade-up" data-aos-delay="150">
+          <a href="https://kotlamedicalstores.com" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-44 overflow-hidden rounded-xl bg-gradient-to-br from-sky-100 via-white to-teal-200">
+              <img alt="Kotla Medical Stores website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1576602976047-174e57a47881?q=80&w=1280&auto=format&fit=crop" />
+            </div>
+            <div class="p-2">
+              <h3 class="mt-4 text-xl font-semibold">Kotla Medical Stores</h3>
+              <p class="mt-2 text-gray-600">A medical store website that organizes store information and product details, with a convenient way for customers to contact the store.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-md bg-brand-50 px-2 py-1 text-brand-700">React</span>
+                <span class="rounded-md bg-purple-50 px-2 py-1 text-purple-700">Product Listing</span>
+                <span class="rounded-md bg-pink-50 px-2 py-1 text-pink-700">Contact Integration</span>
+              </div>
+              <span class="mt-4 inline-block text-sm font-semibold text-brand-700">Visit Website ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Sri Gayathri Skin Clinic -->
+        <article class="group overflow-hidden rounded-2xl bg-white/80 p-4 shadow-xl backdrop-blur-md transition hover:-translate-y-1 hover:shadow-2xl glass-border" data-aos="fade-up">
+          <a href="https://srigayathriskinclinic.googlepages.in" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-44 overflow-hidden rounded-xl bg-gradient-to-br from-rose-100 via-white to-pink-200">
+              <img alt="Sri Gayathri Skin Clinic website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1280&auto=format&fit=crop" />
+            </div>
+            <div class="p-2">
+              <h3 class="mt-4 text-xl font-semibold">Sri Gayathri Skin Clinic</h3>
+              <p class="mt-2 text-gray-600">A clinic website designed to introduce the practice, present key information clearly, and make it easier for visitors to get in touch.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-md bg-brand-50 px-2 py-1 text-brand-700">React</span>
+                <span class="rounded-md bg-purple-50 px-2 py-1 text-purple-700">Service Information</span>
+                <span class="rounded-md bg-pink-50 px-2 py-1 text-pink-700">Responsive UI</span>
+              </div>
+              <span class="mt-4 inline-block text-sm font-semibold text-brand-700">Visit Website ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Sri Visweswara Nursery -->
+        <article class="group overflow-hidden rounded-2xl bg-white/80 p-4 shadow-xl backdrop-blur-md transition hover:-translate-y-1 hover:shadow-2xl glass-border" data-aos="fade-up" data-aos-delay="75">
+          <a href="https://sriviswesarahitechnursery.com" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-44 overflow-hidden rounded-xl bg-gradient-to-br from-lime-200 via-green-100 to-emerald-300">
+              <img alt="Sri Visweswara Nursery website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1280&auto=format&fit=crop" />
+            </div>
+            <div class="p-2">
+              <h3 class="mt-4 text-xl font-semibold">Sri Visweswara Nursery</h3>
+              <p class="mt-2 text-gray-600">A green-themed nursery website featuring plant categories, a visual gallery, and essential nursery information for visitors.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-md bg-brand-50 px-2 py-1 text-brand-700">React</span>
+                <span class="rounded-md bg-purple-50 px-2 py-1 text-purple-700">Gallery</span>
+                <span class="rounded-md bg-pink-50 px-2 py-1 text-pink-700">Responsive UI</span>
+              </div>
+              <span class="mt-4 inline-block text-sm font-semibold text-brand-700">Visit Website ↗</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMIC PROJECTS -->
+  <section id="academic-projects" class="relative bg-white py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="mb-10 text-center">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brand-700">Academic & Technical Work</p>
+        <h2 class="mt-2 text-3xl font-extrabold text-gray-900">Academic Projects</h2>
+        <p class="mt-3 text-gray-600">Selected projects demonstrating my experience in AI and full-stack development.</p>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-2">
+
+        <article class="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl transition hover:-translate-y-1 hover:shadow-2xl" data-aos="fade-up">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-indigo-600">
+            <i class="fas fa-hand-sparkles text-xl"></i>
+          </div>
+
+          <h3 class="text-xl font-bold text-gray-900">Air Writing Recognition System</h3>
+
+          <p class="mt-3 leading-relaxed text-gray-600">
+            Developed an AI-based system to recognize characters written in the air using real-time hand gesture tracking. Used MediaPipe and OpenCV for hand landmark detection, TensorFlow/Keras for character classification, and FastAPI with React for the application.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-md bg-indigo-50 px-3 py-1 text-indigo-700">MediaPipe</span>
+            <span class="rounded-md bg-indigo-50 px-3 py-1 text-indigo-700">OpenCV</span>
+            <span class="rounded-md bg-indigo-50 px-3 py-1 text-indigo-700">TensorFlow/Keras</span>
+            <span class="rounded-md bg-indigo-50 px-3 py-1 text-indigo-700">FastAPI</span>
+            <span class="rounded-md bg-indigo-50 px-3 py-1 text-indigo-700">React</span>
+          </div>
+        </article>
+
+        <article class="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl transition hover:-translate-y-1 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 text-purple-600">
+            <i class="fas fa-users text-xl"></i>
+          </div>
+
+          <h3 class="text-xl font-bold text-gray-900">HR & Employee Performance Management System</h3>
+
+          <p class="mt-3 leading-relaxed text-gray-600">
+            Developed a full-stack HR management application for attendance, payroll, leave management, and performance tracking. Implemented role-based access, payroll automation, leave workflows, secure document storage, and API communication between frontend and backend.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-md bg-purple-50 px-3 py-1 text-purple-700">Full-Stack Development</span>
+            <span class="rounded-md bg-purple-50 px-3 py-1 text-purple-700">API Integration</span>
+            <span class="rounded-md bg-purple-50 px-3 py-1 text-purple-700">Role-Based Access</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="relative bg-gray-50 py-20">
+    <div class="mx-auto max-w-7xl px-6">
+
+      <div class="mb-12 text-center">
+        <span class="text-sm font-semibold uppercase tracking-widest text-blue-600">My Journey</span>
+        <h2 class="mt-3 text-3xl font-extrabold text-gray-900 md:text-4xl">Experience & Education</h2>
+        <p class="mt-3 text-gray-600">My professional experience, internships, and academic background.</p>
+      </div>
+
+      <div class="grid gap-10 md:grid-cols-2">
+
+        <!-- WORK EXPERIENCE -->
+        <div data-aos="fade-right">
+          <h3 class="mb-6 flex items-center gap-3 text-xl font-bold text-gray-900">
+            <span class="rounded-lg bg-blue-100 p-2 text-blue-600">
+              <i class="fas fa-briefcase"></i>
+            </span>
+            Work Experience & Internships
+          </h3>
+
+          <div class="space-y-6">
+
+            <!-- Drushyanth -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div class="flex items-start justify-between gap-3">
+                <h4 class="text-lg font-bold text-gray-900">Web Developer</h4>
+                <span class="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Aug – Nov 2026</span>
+              </div>
+
+              <p class="mt-1 font-medium text-blue-600">Drushyanth Digital Marketing Services</p>
+
+              <p class="mt-3 leading-relaxed text-gray-600">
+                Developed dynamic and responsive websites using React.js. Built reusable components, created user-friendly interfaces, and improved website functionality and design.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">React.js</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">JavaScript</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">Web Development</span>
+              </div>
+            </div>
+
+            <!-- SpyD -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div class="flex items-start justify-between gap-3">
+                <h4 class="text-lg font-bold text-gray-900">Frontend Developer</h4>
+                <span class="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Jan – May 2026</span>
+              </div>
+
+              <p class="mt-1 font-medium text-blue-600">SpyD</p>
+
+              <p class="mt-3 leading-relaxed text-gray-600">
+                Worked on frontend and backend development tasks using modern web technologies. Assisted in developing and testing web applications while gaining practical experience in React, SQL, APIs, and debugging.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">React</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">SQL</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">APIs</span>
+              </div>
+            </div>
+
+            <!-- Infosys -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div class="flex items-start justify-between gap-3">
+                <h4 class="text-lg font-bold text-gray-900">Python Full-Stack Intern</h4>
+                <span class="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Oct 2025 – Jan 2026</span>
+              </div>
+
+              <p class="mt-1 font-medium text-blue-600">Infosys Springboard</p>
+
+              <p class="mt-3 leading-relaxed text-gray-600">
+                Completed a structured internship in Python Full-Stack Development. Built full-stack applications using Django REST Framework and MySQL through weekly assignments and a capstone project under mentor guidance.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">Python</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">Django</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">MySQL</span>
+              </div>
+            </div>
+
+            <!-- AICTE -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div class="flex items-start justify-between gap-3">
+                <h4 class="text-lg font-bold text-gray-900">AI & ML Virtual Intern</h4>
+                <span class="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Apr – Jun 2024</span>
+              </div>
+
+              <p class="mt-1 font-medium text-blue-600">AICTE</p>
+
+              <p class="mt-3 leading-relaxed text-gray-600">
+                Completed an AI and Machine Learning internship with hands-on experience in Python, Scikit-learn, and NumPy. Worked on supervised and unsupervised learning techniques using real-world datasets.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">Python</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">Machine Learning</span>
+                <span class="rounded-md bg-gray-100 px-3 py-1 text-xs text-gray-700">NumPy</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <div data-aos="fade-left">
+          <h3 class="mb-6 flex items-center gap-3 text-xl font-bold text-gray-900">
+            <span class="rounded-lg bg-purple-100 p-2 text-purple-600">
+              <i class="fas fa-graduation-cap"></i>
+            </span>
+            Education
+          </h3>
+
+          <div class="space-y-6">
+
+            <!-- BTech -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <span class="text-xs font-semibold uppercase tracking-wider text-purple-600">Bachelor's Degree</span>
+
+              <h4 class="mt-2 text-lg font-bold text-gray-900">B.Tech – Computer Science & Engineering</h4>
+
+              <p class="mt-1 font-medium text-blue-600">Specialization: Artificial Intelligence</p>
+
+              <p class="mt-3 text-sm text-gray-600">
+                ISTS Women's Engineering College<br />
+                Affiliated to JNTUK
+              </p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-gray-100 pt-4">
+                <span class="text-sm text-gray-500">2022 – 2026</span>
+                <span class="rounded-full bg-green-50 px-4 py-1.5 text-sm font-bold text-green-700">CGPA: 8.73</span>
+              </div>
+            </div>
+
+            <!-- Intermediate -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <span class="text-xs font-semibold uppercase tracking-wider text-purple-600">Intermediate</span>
+
+              <h4 class="mt-2 text-lg font-bold text-gray-900">MPC – Mathematics, Physics & Chemistry</h4>
+
+              <p class="mt-3 text-sm text-gray-600">Government Junior College</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-gray-100 pt-4">
+                <span class="text-sm text-gray-500">2020 – 2022</span>
+                <span class="rounded-full bg-gray-100 px-4 py-1.5 text-sm font-bold text-gray-700">CGPA: 7.00</span>
+              </div>
+            </div>
+
+            <!-- SSC -->
+            <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <span class="text-xs font-semibold uppercase tracking-wider text-purple-600">Secondary Education</span>
+
+              <h4 class="mt-2 text-lg font-bold text-gray-900">SSC</h4>
+
+              <p class="mt-3 text-sm text-gray-600">Government Girls High School</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-gray-100 pt-4">
+                <span class="text-sm text-gray-500">2019 – 2020</span>
+                <span class="rounded-full bg-gray-100 px-4 py-1.5 text-sm font-bold text-gray-700">CGPA: 9.55</span>
+              </div>
+            </div>
+
+            <!-- Awards -->
+            <div class="rounded-2xl border border-yellow-100 bg-gradient-to-br from-yellow-50 to-white p-6 shadow-lg">
+              <div class="flex items-center gap-3">
+                <span class="rounded-lg bg-yellow-100 p-3 text-yellow-600">
+                  <i class="fas fa-award"></i>
+                </span>
+                <h4 class="text-lg font-bold text-gray-900">Awards & Achievements</h4>
+              </div>
+
+              <p class="mt-4 leading-relaxed text-gray-700">
+                All-Rounder of the Year Award for excellence in academics and co-curricular activities.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="relative py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="grid items-center gap-12 md:grid-cols-2">
+
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-extrabold">Let's work together</h2>
+
+          <p class="mt-3 text-gray-600">
+            Have an opportunity or collaboration in mind? Send a message — I usually reply within a day.
+          </p>
+
+          <div class="mt-6 space-y-2 text-sm text-gray-700">
+            <p>
+              📧
+              <a class="font-semibold hover:underline" href="mailto:masakapalligayathri@gmail.com`">
+                masakapalligayathri@gmail.com
+              </a>
+            </p>
+
+            <p>
+              🔗
+              <a class="font-semibold hover:underline" href="https://www.linkedin.com/in/masakapalligayathri" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              ·
+              <a class="font-semibold hover:underline" href="https://github.com/gayathrimasakapalli" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </div>
+        </div>
+
+        <form
+          action="https://formspree.io/f/meolqykl"
+          method="POST"
+          data-aos="fade-left"
+          class="rounded-2xl bg-white/80 p-6 shadow-xl backdrop-blur-md glass-border"
+        >
+          <div class="grid gap-4">
+
+            <input
+              type="text"
+              name="name"
+              class="w-full rounded-xl border border-gray-300/80 bg-white/60 px-4 py-3 outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200"
+              placeholder="Your Name"
+              required
+            />
+
+            <input
+              type="email"
+              name="email"
+              class="w-full rounded-xl border border-gray-300/80 bg-white/60 px-4 py-3 outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200"
+              placeholder="Your Email"
+              required
+            />
+
+            <textarea
+              name="message"
+              rows="5"
+              class="w-full rounded-xl border border-gray-300/80 bg-white/60 px-4 py-3 outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200"
+              placeholder="Your Message"
+              required
+            ></textarea>
+
+            <button
+              type="submit"
+              class="rounded-xl bg-gradient-to-r from-brand-500 to-neon px-5 py-3 font-semibold text-white shadow hover:drop-shadow-glow"
+            >
+              Send
+            </button>
+
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="relative border-t bg-white/70 py-8 text-center text-sm text-gray-600 backdrop-blur-md">
+    <p>© <span id="currentYear"></span> Masakapalli Gayathri. All rights reserved.</p>
+    <p class="mt-2">Designed and developed with care.</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    // Initialize animations
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 80
+    });
+
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+
+    function setMenuOpen(isOpen) {
+      mobileNav?.classList.toggle('hidden', !isOpen);
+      menuBtn?.setAttribute('aria-expanded', String(isOpen));
+      menuBtn?.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    }
+
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+      setMenuOpen(!isOpen);
+    });
+
+    mobileNav?.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    // Current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Typewriter effect
+    const roles = [
+      'React.js Developer',
+      'Frontend Developer',
+      'Web Developer'
+    ];
+
+    const el = document.getElementById('typewrite');
+
+    let i = 0;
+    let j = 0;
+    let deleting = false;
+
+    if (el) {
+      function type() {
+        const word = roles[i % roles.length];
+
+        el.textContent = deleting
+          ? word.slice(0, j--)
+          : word.slice(0, j++);
+
+        if (!deleting && j === word.length + 4) {
+          deleting = true;
+        }
+
+        if (deleting && j === 0) {
+          deleting = false;
+          i++;
+        }
+
+        const speed = deleting ? 60 : 120;
+        setTimeout(type, speed);
+      }
+
+      type();
+    }
+  </script>
+
+</body>
+</html>
